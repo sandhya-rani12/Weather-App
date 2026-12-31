@@ -1,0 +1,57 @@
+
+body {
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.weather-box {
+    background-color: white;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.weather-box h1 {
+    color: #0984e3;
+    font-weight: bold;
+}
+
+.form-control {
+    padding: 12px;
+}
+
+.btn-primary {
+    padding: 12px 25px;
+}
+
+#temperature {
+    font-size: 45px;
+    font-weight: bold;
+    color: #0984e3;
+    margin-top: 10px;
+}
+
+#description {
+    text-transform: capitalize;
+    color: #555;
+    margin-top: 15px;
+}
+
+#cityName {
+    font-weight: bold;
+    color: #333;
+}
+
+@media (max-width: 480px) {
+
+    .weather-box {
+        padding: 20px;
+    }
+
+    #temperature {
+        font-size: 38px;
+    }
+
+}
